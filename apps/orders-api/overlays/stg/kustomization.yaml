@@ -5,4 +5,4 @@ resources:
 images:
   - name: orders-api
     newName: localhost:5000/orders-api
-    newTag: sha-0f88bf2
+    newTag: sha-984e116
